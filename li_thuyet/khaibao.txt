@@ -1,0 +1,70 @@
+struct VATTU {
+    char MAVT[11];     
+    char TENVT[51];    
+    char DVT[11];      
+    int SoLuongTon;    
+    int height;        
+};
+
+struct nodeVT {
+    VATTU vt;
+    nodeVT *left;
+    nodeVT *right;
+};
+typedef nodeVT* treeVT;   
+
+struct CT_HOADON {
+    char MAVT[11];
+    int SoLuong;
+    float DonGia;
+    float VAT;         
+};
+
+struct nodeCTHD {
+    CT_HOADON cthd;
+    nodeCTHD *next;
+};
+typedef nodeCTHD* PTRCTHD;
+
+struct Date {
+    int ngay;
+    int thang;
+    int nam;
+};
+
+struct HOADON {
+    char SoHD[21];   
+    Date NgayLap;
+    char Loai;       
+    PTRCTHD dscthd=NULL;  
+};
+
+struct nodeHD {
+    HOADON hd;
+    nodeHD *next;
+};
+typedef nodeHD* PTRHD;
+
+struct NHANVIEN {
+    char MANV[11];
+    char HO[31];
+    char TEN[21];
+    char PHAI[4];   
+    PTRHD dshd=NULL;     
+};
+
+
+const int MAX_NV = 500;
+struct DS_NHANVIEN {
+    int n=0;                   
+    NHANVIEN* nodes[MAX_NV];  
+};
+
+
+int main() {
+    treeVT dsvt = NULL;        
+    DS_NHANVIEN dsnv;  
+          
+
+    return 0;
+}

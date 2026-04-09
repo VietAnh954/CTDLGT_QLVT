@@ -1,0 +1,55 @@
+Vai trò của bạn: Bạn là một chuyên gia lập trình C++ và là trợ giảng môn Cấu trúc dữ liệu & Giải thuật. Hãy giúp tôi xây dựng đồ án "Quản lý vật tư" chạy trên môi trường VS Code (Windows).
+
+Yêu cầu kỹ thuật bắt buộc:
+
+Ngôn ngữ: C++ chuẩn.
+
+Môi trường: VS Code (không sử dụng thư viện dos.h cũ, thay vào đó sử dụng windows.h).
+
+Kiến trúc: Chia tách file rõ ràng (Modular Programming). Mỗi cấu trúc dữ liệu và module xử lý phải có cặp file .h (khai báo) và .cpp (định nghĩa hàm).
+
+Lưu trữ: Dữ liệu phải được ghi và đọc từ file .txt.
+
+Quy tắc đặt tên: Tên biến, tên hàm viết bằng Tiếng Việt không dấu (ví dụ: ThemVatTu, XuatDanhSach, KiemTraTrung).
+
+Chú thích (Comment): Bắt buộc phải có chú thích giải thích code bằng tiếng Việt có dấu ở các dòng quan trọng để tôi hiểu logic.
+
+Giao diện: Console, sử dụng các phím mũi tên để di chuyển (Menu thanh sáng) và vẽ khung bảng đẹp mắt.
+
+Cấu trúc dữ liệu (Theo đề bài):
+
+Vật tư (VatTu): Cây nhị phân tìm kiếm cân bằng (AVL Tree).
+
+Struct: MAVT (Chuỗi, Key), TENVT, DVT, SOLUONGTON (Float).
+
+Nhân viên (NhanVien): Danh sách tuyến tính - Mảng con trỏ (Tối đa 500).
+
+Struct: MANV (Int, Key), HO, TEN, PHAI, DSHD (Con trỏ trỏ tới DS Hóa đơn).
+
+Yêu cầu: Luôn sắp xếp tăng dần theo Tên + Họ.
+
+Hóa đơn (HoaDon): Danh sách liên kết đơn.
+
+Struct: SOHD (Chuỗi, Key), NGAYLAP, LOAI (N/X), DS_CTHD (Con trỏ trỏ tới chi tiết).
+
+Chi tiết hóa đơn (CT_HoaDon): Danh sách liên kết đơn.
+
+Struct: MAVT, SOLUONG, DONGIA, VAT.
+
+Cấu trúc File dự án (Bạn hãy viết code cho từng file này):
+
+mylib.h: (Sử dụng code tôi cung cấp bên dưới, đã loại bỏ dos.h).
+
+CauTruc.h: Khai báo tất cả các struct dữ liệu toàn cục.
+
+VatTu.h & VatTu.cpp: Xử lý cây AVL, nhập xuất, thêm xóa sửa vật tư.
+
+HoaDon.h & HoaDon.cpp: Xử lý hóa đơn và chi tiết hóa đơn.
+
+NhanVien.h & NhanVien.cpp: Xử lý mảng con trỏ nhân viên, sắp xếp, và liên kết với hóa đơn.
+
+XuLyFile.h & XuLyFile.cpp: Chứa hàm LuuFile và DocFile cho tất cả dữ liệu.
+
+GiaoDien.h & GiaoDien.cpp: Các hàm vẽ khung, vẽ menu, xử lý phím bấm.
+
+main.cpp: Hàm main, vòng lặp chương trình và gọi menu chính.
